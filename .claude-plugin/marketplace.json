@@ -1,0 +1,17 @@
+{
+  "name": "connectmq",
+  "owner": {
+    "name": "ConnectMQ",
+    "url": "https://connectmq.com"
+  },
+  "metadata": {
+    "description": "ConnectMQ plugins for Claude"
+  },
+  "plugins": [
+    {
+      "name": "connectmq",
+      "source": "./",
+      "description": "Connect devices and apps to the ConnectMQ managed MQTT broker, design ISA-95 topic trees and ACL rules, decode MQTT reason codes, size the right plan and plan migrations from other brokers."
+    }
+  ]
+}

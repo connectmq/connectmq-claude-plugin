@@ -1,0 +1,23 @@
+{
+  "name": "connectmq",
+  "displayName": "ConnectMQ",
+  "version": "1.0.0",
+  "description": "Connect devices and apps to the ConnectMQ managed MQTT broker, design ISA-95 topic trees and ACL rules, decode MQTT reason codes, size the right plan and plan migrations from other brokers.",
+  "author": {
+    "name": "ConnectMQ",
+    "url": "https://connectmq.com"
+  },
+  "homepage": "https://docs.connectmq.com",
+  "repository": "https://github.com/connectmq/connectmq-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "mqtt",
+    "iot",
+    "iiot",
+    "broker",
+    "isa-95",
+    "unified-namespace",
+    "esp32",
+    "connectmq"
+  ]
+}
