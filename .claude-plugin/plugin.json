@@ -1,13 +1,14 @@
 {
   "name": "connectmq",
   "displayName": "ConnectMQ",
-  "version": "1.0.0",
-  "description": "Connect devices and apps to the ConnectMQ managed MQTT broker, design ISA-95 topic trees and ACL rules, decode MQTT reason codes, size the right plan and plan migrations from other brokers.",
+  "version": "1.1.0",
+  "description": "Connect devices and apps to the ConnectMQ managed MQTT broker, and connect Claude to your devices through the ConnectMQ MCP server: read live values, send commands, watch alerts. Also designs ISA-95 topic trees and ACL rules, decodes MQTT reason codes, sizes plans and plans migrations.",
   "author": {
     "name": "ConnectMQ",
     "url": "https://connectmq.com"
   },
   "homepage": "https://docs.connectmq.com",
+  "privacyPolicyUrl": "https://connectmq.com/privacy/",
   "repository": "https://github.com/connectmq/connectmq-claude-plugin",
   "license": "MIT",
   "keywords": [
@@ -18,6 +19,9 @@
     "isa-95",
     "unified-namespace",
     "esp32",
-    "connectmq"
+    "connectmq",
+    "mcp",
+    "ai-agents",
+    "api"
   ]
 }

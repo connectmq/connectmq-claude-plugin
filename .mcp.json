@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "connectmq": {
+      "type": "http",
+      "url": "https://mcp.connectmq.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${CONNECTMQ_API_KEY}"
+      }
+    }
+  }
+}

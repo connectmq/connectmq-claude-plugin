@@ -11,7 +11,7 @@
     {
       "name": "connectmq",
       "source": "./",
-      "description": "Connect devices and apps to the ConnectMQ managed MQTT broker, design ISA-95 topic trees and ACL rules, decode MQTT reason codes, size the right plan and plan migrations from other brokers."
+      "description": "Connect devices and apps to the ConnectMQ managed MQTT broker, and connect Claude to your devices through the ConnectMQ MCP server: read live values, send commands, watch alerts. Also designs ISA-95 topic trees and ACL rules, decodes MQTT reason codes, sizes plans and plans migrations."
     }
   ]
 }
