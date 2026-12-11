@@ -63,7 +63,7 @@ Without the key the plugin's skills and commands still work; only the `connectmq
 - "Design a topic tree and ACL rules for 3 plants with 40 machines each."
 - "We have 500 sensors sending 200 bytes every 30 seconds. Which ConnectMQ plan do we need?"
 - "Plan our migration from Mosquitto to ConnectMQ."
-- With the MCP server: "Which devices are offline right now?", "Show me the latest temperature on every machine in line 1.", "Alert me when `{temperature}` goes above 80 on `factory/+/telemetry`.", "Send `{"action":"stop"}` to press 8." (Claude asks before sending.)
+- With the MCP server: "Which devices are offline right now?", "Show me the latest temperature on every machine in line 1.", "Alert me when `{temperature}` goes above 80 on `factory/+/telemetry`.", "Stop press 8." (Claude shows the topic and payload it worked out and asks before sending.)
 
 ## Getting your credentials
 

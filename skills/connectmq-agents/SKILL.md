@@ -54,7 +54,10 @@ If the MCP tools are not available (no key, other environment), use the Public A
 Commands can move real machines.
 
 1. Find the command topic from the device's published topics, the topic tree or the user's naming (e.g. `…/press-08/cmd`).
-2. **Show the exact topic, payload, QoS and retain flag and ask the user to confirm** before `publish_message`. Never publish commands with `retain: true` unless the user wants the value to persist (a retained command is re-delivered to every new subscriber).
+2. **Confirm before publishing:**
+   - If the user's request already names the exact topic and payload (e.g. "send `{"action":"stop"}` to `acme/line1/press-08/cmd`"), that is the confirmation: publish it.
+   - If you worked out the topic or the payload yourself (e.g. "stop press 8", "set line 2 to 75 °C"), show the exact topic, payload, QoS and retain flag and **wait for the user's yes** before `publish_message`.
+   - Never publish commands with `retain: true` unless the user wants the value to persist (a retained command is re-delivered to every new subscriber).
 3. `publish_message` with `json` for objects (or `payload` for text). It reports `result` (`Success`, `NotAuthorized`, `QuotaExceeded`…).
 4. To confirm the device reacted, call `read_messages` on its status/reply topic **before or in parallel with** the publish, or read it again right after.
 
@@ -127,6 +130,6 @@ Limits: 300 requests/min per key, 60 MQTT calls (publish/read/stream) per minute
 ## Safety rules
 
 - Prefer a **read-only key** when the user only wants monitoring.
-- Confirm every command and every change (ACL, credentials, rule deletion, webhooks) with the user before calling the tool.
+- Confirm every command you worked out yourself, and every change to ACL, credentials, rules and webhooks, with the user before calling the tool. A request that already states the exact command or change counts as confirmation.
 - Never print API keys, MQTT passwords or webhook secrets back except when the user explicitly asked to see a newly created one, and then only once.
 - Do not create test topics, rules or webhooks in a production workspace without saying so; clean them up afterwards (`delete_topics`, `delete_alert_rule`, `delete_webhook`).

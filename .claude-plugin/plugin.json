@@ -1,7 +1,7 @@
 {
   "name": "connectmq",
   "displayName": "ConnectMQ",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Connect devices and apps to the ConnectMQ managed MQTT broker, and connect Claude to your devices through the ConnectMQ MCP server: read live values, send commands, watch alerts. Also designs ISA-95 topic trees and ACL rules, decodes MQTT reason codes, sizes plans and plans migrations.",
   "author": {
     "name": "ConnectMQ",
